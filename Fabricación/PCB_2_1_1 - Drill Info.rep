@@ -1,0 +1,25 @@
+ULTIBOARD DRILL REPORT
+
+Design: PCB_2_1_1
+
+DRILL FILE SETTINGS
+Excellon 2, Absolute, Metric, 3.4 
+
+
+DEFINITION COPPER LAYERS
+Copper Top
+Copper Bottom
+
+
+--------------------------------------------------------------------
+
+DRILLFILE                                  LAMINATION
+PCB_2_1_1 - Copper Top-Copper Bottom.drl   Copper Top .. Copper Bottom
+
+TOOL     SIZE   TYPE  COUNT
+   1   0.9000    PTH     24
+   2   1.3000    PTH      7
+   3   0.8890    PTH     49
+   4   0.9949    PTH      2
+   5   0.5300    PTH      9
+   6   0.6000    PTH     15
